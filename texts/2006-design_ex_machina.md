@@ -18,6 +18,8 @@ Projeto de conclusão de curso de graduação em Design da [Pontifícia Universi
 
 [![Creative Commons License](http://i.creativecommons.org/l/by-nc-nd/4.0/80x15.png)](http://creativecommons.org/licenses/by-nc-nd/4.0/deed.en_US) Design Ex Machina by Felipe Kaizer is licensed under a [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License](http://creativecommons.org/licenses/by-nc-nd/4.0/deed.en_US). Permissions beyond the scope of this license may be available at http://felipekaizer.com/.
 
+https://doi.org/10.17771/PUCRio.acad.11232
+
 ***
 
 **Resumo**: O presente estudo discute a relevância das considerações usuais da atividade de projeto à luz da teoria da ação da pensadora alemã Hannah Arendt. Não se busca aqui conclusões definitivas sobre as motivações do *design*, mas, antes, se procura entender qual pode ser a contribuição dada pela teoria política arendtiana à crítica e ao exercício do *design*. O principal objetivo é, portanto, tentar perceber quais são as implicações imediatas, as impossibilidades, os impedimentos e as condições das suposições sobre o caráter político da atividade de projeto diante dos desafios colocados por autores como Arendt, Zygmunt Bauman, Aristóteles, Herbert Simon, Walter Gropius, entre outros.
