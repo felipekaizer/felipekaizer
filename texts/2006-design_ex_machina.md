@@ -16,9 +16,9 @@ A todos os projetistas que, saudavelmente, já cogitaram abandonar o exercício 
 
 Projeto de conclusão de curso de graduação em Design da [Pontifícia Universidade Católica do Rio de Janeiro](http://www.puc-rio.br/) orientado pelo Prof. João de Souza Leite e defendido no segundo semestre de 2006. Revisado e autopublicado em 2014.
 
-[![Creative Commons License](http://i.creativecommons.org/l/by-nc-nd/4.0/80x15.png)](http://creativecommons.org/licenses/by-nc-nd/4.0/deed.en_US) Design Ex Machina by Felipe Kaizer is licensed under a [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License](http://creativecommons.org/licenses/by-nc-nd/4.0/deed.en_US). Permissions beyond the scope of this license may be available at http://felipekaizer.com/.
+[https://doi.org/10.17771/PUCRio.acad.11232](https://doi.org/10.17771/PUCRio.acad.11232)
 
-https://doi.org/10.17771/PUCRio.acad.11232
+[![Creative Commons License](http://i.creativecommons.org/l/by-nc-nd/4.0/80x15.png)](http://creativecommons.org/licenses/by-nc-nd/4.0/deed.en_US) Design Ex Machina by Felipe Kaizer is licensed under a [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License](http://creativecommons.org/licenses/by-nc-nd/4.0/deed.en_US). Permissions beyond the scope of this license may be available at http://felipekaizer.com/.
 
 ***
 
